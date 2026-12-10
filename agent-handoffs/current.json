@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "task_id": "D154-D153-MANIFEST-EOL-PORTABILITY",
-  "title": "D153 manifest EOL portability fix",
-  "state": "complete",
-  "generated_utc": "2026-11-28T11:41:53.309135Z",
+  "task_id": "D154-DRAFT-OFFLINE-SCOPE-SIU2027",
+  "title": "D-154 draft: offline open-data scope, SIU 2027 interim output, three-person team, adviser/mentor process ended",
+  "state": "verification",
+  "generated_utc": "2026-12-10T19:33:00.160741Z",
   "repository": {
-    "head": "488cf6366b2297c6d999521e1e206230172b84d7",
-    "branch": "codex/d153-turkish-manifest-portability-fix",
+    "head": "2b339077e06a91daa7e25e4f996be5fbd8acc9bc",
+    "branch": "codex/d154-offline-scope-siu2027",
     "status_porcelain": [
       " M agent-handoffs/current.json",
-      " M p0-env/scripts/test-d148-publication-eol-portability.py",
-      " M p0-env/scripts/verify-d148-week13-turkish-guide.py"
+      " M research_decisions.md",
+      "?? CLAUDE.md"
     ]
   },
   "canonical_sources": [
@@ -20,7 +20,7 @@
     },
     {
       "path": "research_decisions.md",
-      "sha256": "80691714f5cfb74e89408ee7ca1cac7f3289b26c140d540ecc2f0aa9b32bad9f"
+      "sha256": "94b42b1aad7efc28091ba6b634b2e10a8e243a6817320806505cfa9cb47d6438"
     },
     {
       "path": "experiment_protocol.md",
@@ -56,16 +56,19 @@
     ]
   },
   "scope": [
-    "Normalize Week13 manifest self-hash through the declared CRLF-to-LF portable byte rule and cover it in the publication EOL regression test; no artifact, evidence, claim, runtime or submission change."
+    "Local edits to the D-154 Acik (draft) decision in research_decisions.md and the CLAUDE.md onboarding pointer only; no data, model, LLM, runtime, external communication, upload or submission."
   ],
   "completed": [
-    "Native Windows Week13 verifier and D148 EOL portability regression both pass; only verifier, regression test and operational handoff changed."
+    "Appended D-154 draft with scope, SIU 2027 interim target, team roles, analysis preregistration and G0a/G0b/G1/G2/G4/G5 gates.",
+    "Recorded the user's 2026-12-10 statement that the project no longer proceeds with adviser and mentors (D-154 item 4b); the user explicitly confirmed on 2026-12-10 that mentor-derived scientific validity gates remain binding team standards; adviser approvals replaced by written approval of the three team members.",
+    "Mentor policy and Week13 verifiers pass; verify-network-delay-headroom-decision-inputs.py fails its resources check, which does not read research_decisions.md and was not investigated."
   ],
   "next_actions": [
-    "Commit, push, open and merge focused hotfix PR; then verify an LF checkout."
+    "User approved commit, push and PR on 2026-12-10; merge is not approved.",
+    "Three team members review and accept D-154; then set status to Kabul edildi and record authors, order and thesis ownership."
   ],
   "open_questions": [
-    "None for D154; scientific and submission gates remain unchanged."
+    "Whether an institutional thesis submission still requires an adviser; thesis ownership; EASE 2027 disposition."
   ],
   "verification": {
     "command": ".\\tools\\invoke-agent-handoff.ps1 verify",
