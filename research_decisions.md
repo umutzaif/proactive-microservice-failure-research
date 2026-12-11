@@ -3884,3 +3884,110 @@ or execution authority is created.
   convenience copies, deterministic verification and repository commit/push/PR/merge under the
   user's continuing instruction. It authorizes no runtime, receipt recovery, evidence relabeling,
   external message, upload, submission, publication, registration or payment.
+
+## D-154 - Açık veri setiyle çevrimdışı tez kapsamı, SIU 2027 ara çıktısı ve üç kişilik ekip
+
+- Durum: **Açık (taslak, `2026-12-10`)**. Kullanıcının isteğiyle hazırlandı; kullanıcının ve iki
+  ekip üyesinin kabulünü bekliyor. Kabul edilene kadar veri indirme, ayrıştırma, etiketleme, model eğitimi,
+  LLM çağrısı veya bildiri gönderimi yetkisi vermez.
+- Karar (önerilen):
+  1. **Kapsam:** D-112'nin "feature/model/LLM/RCA yeni kapsam kararı olmadan gelecek çalışmadır"
+     sınırı, yalnız **çevrimdışı açık veri** üzerinde açılır. Birincil aday RCAEval RE2'dir; uygunluğu
+     G0a kapısında doğrulanır. Canlı ortam kapıları (D-063, D-064 canlı toplama koşulları, D-112,
+     D-147, D-149 ve AGENTS.md mentör kapıları) değişmez. D-147 yeniden açılmaz; canlı koşu, fault
+     injection, runtime veya yeni run ID bu karar kapsamında yoktur.
+  2. **Ara çıktı:** Proaktif RCA tez planının Faz 0, Faz 1 ve baseline adımı, SIU 2027'ye
+     (son tarih `2027-02-01` 23:59 TSİ, 4 sayfa, Türkçe, çift kör) ara bildiri olarak hazırlanır.
+     Plan A: manifestation etiketli erken uyarı değerlendirmesi. Plan B (G0a geçilemezse): mevcut
+     D-148 CPU bulgusunun Türkçe bildirisi. Aynı içerik değerlendirme sürerken EASE 2027'ye
+     gönderilmez; D-151 EASE yolunun akıbeti ayrı bir kararla kapatılır veya ertelenir.
+  3. **Ekip:** Katkıcılar `umutzaif` (bilimsel sözleşme, etiketleme, yazım, gönderim),
+     `CikolataliPuding` (veri hattı, ML baseline'ları, şekiller) ve `selameddin` (literatür, eşik
+     kuralı baseline'ı, şablon, bağımsız yeniden üretim). Her iş paketinin bir sahibi ve ayrı bir
+     gözden geçireni vardır. Dış iletişim, repo daveti ve CMT gönderimi yalnız kullanıcı tarafından
+     yapılır. Yazar listesi, sırası ve tezin kime ait olduğu bu karar kabul edilirken yazılır.
+  4. **Analiz ön kaydı (veriye bakılmadan bağlayıcı):**
+     - Pozitif etiket D-005 `failure_manifestation` anıdır; `injection_start` pozitif sayılmaz.
+     - Her sistem için SLO sözleşmesi, manifestation sonuçları görülmeden versiyonlu dosya olarak
+       dondurulur.
+     - Pencere, gözlem ve ufuk D-006'dır (5 sn, 150 sn, 30 sn; 15 ve 60 sn duyarlılık).
+     - Bölme birimi D-007'ye göre bağımsız olaydır. Bir fault vakasının enjeksiyon öncesi kısmı,
+       aynı vaka pozitif olarak da kullanılıyorsa bağımsız normal kontrol sayılmaz.
+     - **Normal kontrol kuralı (seçenek B, yedek A; kullanıcı seçimi `2026-12-11`):** RE2'de ayrı
+       hatasız koşu bulunmadığı için normal kontroller önceden rol ayrımıyla elde edilir.
+       - B: Manifestation etiketlemesinden önce, sabit tohum `20261211` ile, her sistemden 20 olmak
+         üzere 60 vaka fault tipine göre olabildiğince dengeli seçilir. Bu vakalar yalnız enjeksiyon
+         öncesi kısımlarıyla normal kontrol olarak kullanılır ve hiçbir zaman pozitif sayılmaz.
+         Kalan 210 vaka pozitif adayıdır. Rol listesi ve hash'i etiketlemeden önce commit edilir.
+         Rol ayrımı ile test ayrımı birlikte ve sistem bazında katmanlı yapılır; test kümesi her iki
+         rolden vaka içerir.
+       - B'nin ön koşulları (G0a'da veriyle doğrulanır, sonuçlara bakılmadan): (1) her vaka ayrı
+         bir koşudur; ardışık vakaların enjeksiyon öncesi dönemi önceki vakanın enjeksiyon sonrası
+         kaydıyla çakışmaz. (2) Her normal rol vakasında en az 600 sn kullanılabilir enjeksiyon
+         öncesi süre vardır (önerilen eşik; kabul sırasında onaylanır).
+       - A (yedek): ön koşullardan biri tutmazsa rol ayrımı yapılmaz, 270 vakanın tamamı pozitif
+         adayı olur. Enjeksiyon öncesi kısımlarla hesaplanan yanlış alarm sonuçları "keşif amaçlı;
+         D-064 normal kontrol koşulunu karşılamaz" olarak etiketlenir.
+       - Pozitif sayısı 60'ın altında kalırsa pozitif sonuçlar keşif amaçlı etiketlenir; normal
+         rol vakaları pozitif sayısını artırmak için geri alınmaz.
+     - Test kümesi `2027-01-04` tarihinde ayrılır, hash'i kaydedilir ve `2027-03-05` tarihinde tezin
+       tüm modelleri için bir kez açılır. SIU bildirisi test kümesini kullanmaz; yalnız geliştirme
+       kümesinde olay bazlı çapraz doğrulama sonuçları raporlar.
+     - D-064 hedefi (60 bağımsız pozitif, 60 bağımsız normal) değişmez. Sağlanamazsa sonuçlar
+       keşif amaçlı etiketlenir; hedef küçültülmez.
+     - LLM kullanımı D-008'e uyar; model sürümü sabitlenir, çıktılar önbelleğe alınır.
+  4b. **Danışman ve mentör sürecinin sona ermesi:** kullanıcı `2026-12-10` tarihinde projenin artık
+     danışman ve mentörlerle birlikte ilerlemeyeceğini bildirdi. Bu bir operatör beyanıdır; yazılı
+     bir kapanış belgesi yoktur. Geçmiş mentör ve danışman kayıtları (D-112, D-116, D-121, D-150)
+     tarihsel kanıt olarak değişmez. Bu kararlarla konan bilimsel geçerlilik kapıları (bağımsız
+     birim, sağlık yolu ayrımı, headroom, koşu sayısı durdurma kuralı, 60+60 hedefi) ekibin kendi
+     standardı olarak bağlayıcı kalır; kullanıcı bunu `2026-12-10` tarihinde açıkça onayladı.
+     Kaldırılmaları veya değiştirilmeleri ayrı bir karar ister.
+     Danışman veya mentör onayı isteyen adımların yerini üç ekip üyesinin yazılı onayı alır; dış
+     bakış eksikliği, her iş paketinde sahibinden farklı bir gözden geçiren ve `selameddin`'in
+     bağımsız yeniden üretimiyle kısmen telafi edilir.
+  5. **Karar kapıları:** G0a veri uygunluğu ve G0b erken sinyal (`2026-12-21`; 20 olaylık ön
+     örnekte enjeksiyon ile ilk ihlal arası medyan süre 30 sn ufkun altındaysa iddia "kısa ufuklu
+     tespit" olarak adlandırılır, D-004; G0a ayrıca normal kontrol kuralındaki B ön koşullarını
+     denetler ve B ya da A seçimini kayda geçirir), G1 veri dondurma (`2027-01-04`; B seçildiyse
+     rol listesi hash'i dahil), G2 baseline dondurma
+     (`2027-01-10`), G4 gönderim (`2027-01-29`), G5 tez model dondurma ve test açılışı
+     (`2027-03-05`).
+  6. **Hafif yönetişim:** Çevrimdışı analizde koşu bazlı ön kayıt ve kapanış kararları yerine bu
+     tek analiz ön kaydı ve yukarıdaki kapılar kullanılır. Ön kayıttaki bir maddenin değişmesi yeni
+     bir karar gerektirir.
+- Gerekçe: D-147 sonrasında kendi ortamında normal toplama 3/6'da durdu ve headroom hesaplanamıyor.
+  Açık veri, D-064 ölçeğinde bağımsız olay sağlayabilecek tek gerçekçi yoldur. Projenin
+  actuation/manifestation ayrımı açık verinin enjeksiyon anına dayalı etiketlerine yöntemsel katkı
+  sağlar. SIU ara bildirisi tezin ilk adımlarını erken bir hakem değerlendirmesine açar.
+- Değerlendirilen alternatifler: kendi ortamında yeni veri toplamak (D-147 sonrası takvim ve
+  geçerlilik riski yüksek), yalnız EASE yolunu sürdürmek (katılım belirsiz, tez ilerlemez), yalnız
+  Plan B bildirisi (konu uyumu zayıf, teze yeni katkı yok), SIU için test kümesini Ocak'ta açmak
+  (tezin görülmemiş test ilkesini bozar), koşu bazlı ön kaydı çevrimdışı işe de uygulamak
+  (takvime sığmaz, yeni bilgi eklemez). Normal kontrol için ayrıca: başka bir açık veri setinin
+  normal dönemleri (farklı sistem, RE2 modelinin yanlış alarmını ölçmez), kendi ortamında normal
+  koşular (canlı runtime gerektirir, takvime sığmaz) ve yanlış alarm iddiasını tamamen bırakmak
+  (RQ2'nin asıl sorusunu düşürür) reddedildi.
+- Ödünleşimler: açık veri başka bir ekibin başka bir ortamda ürettiği veridir; sonuçlar kendi ortamımıza
+  genellenemez. Ani enjeksiyonlar erken sinyal içermeyebilir. SIU yalnız çapraz doğrulama sonucu
+  raporlar; bu, bağımsız test kadar güçlü değildir. B yolu pozitif adayları 270'ten 210'a
+  düşürür; 60 pozitif için kalan vakaların en az yaklaşık %29'u manifestation üretmelidir.
+  Üç kişilik ekip koordinasyon yükü getirir.
+- Beklenen fayda: model, LLM ve RCA soruları canlı ortam kapılarını gevşetmeden açılır; test
+  kümesi tezin tek değerlendirmesine saklanır; bağımsız yeniden üretim yazıdan önce yapılır.
+- Olası sınırlılıklar: danışman ve mentör olmadan kapsam, yöntem ve yazım kararları ekip dışından
+  denetlenmez. Kurumsal bir tez teslimi danışman gerektiriyorsa Nisan tez hedefi bu karar
+  kapsamında güvence altında değildir. RCAEval belgeleri `2026-12-11` tarihinde okundu (#182):
+  RE2'de 270 vaka var, veri lisansı kaynaklar arasında tutarsız (Zenodo CC BY 4.0, README ve
+  Hugging Face MIT) ve ayrı hatasız koşu yok. Örnekleme aralığı, kullanıcıya dönük metrik adları
+  ve enjeksiyon öncesi süre henüz veriyle doğrulanmadı. SIU koşulları `2026-12-10` tarihinde resmi siteden
+  okundu ve "Planlandı" etiketlidir; gönderim öncesi yeniden doğrulanmalıdır.
+- Doğrulama/falsifikasyon: kabul öncesinde `p0-env/scripts/verify-mentor-feedback-policy.ps1`
+  geçmelidir. Test kümesi hash'i G1'de kaydedilir; SIU bildirisinde test kümesinden türetilmiş bir
+  sayı bulunması, SLO dosyalarının manifestation sonuçlarından sonra değişmesi, rol listesinin
+  etiketleme sonuçlarından sonra değişmesi, bir vakanın hem pozitif hem normal kontrol olarak
+  kullanılması veya A yolunda yanlış alarm sonucunun keşif etiketi olmadan raporlanması bu kararı
+  ihlal eder.
+- Kapsam/yetki: bu taslak yalnız yerel belge değişikliğidir. Kabul edilene kadar veri, model,
+  LLM, dış iletişim, yükleme, gönderim, kayıt veya ödeme yetkisi vermez; canlı runtime yetkisi
+  hiçbir koşulda vermez.

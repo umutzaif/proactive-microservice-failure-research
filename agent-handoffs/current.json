@@ -1,16 +1,15 @@
 {
   "schema_version": 1,
-  "task_id": "D154-D153-MANIFEST-EOL-PORTABILITY",
-  "title": "D153 manifest EOL portability fix",
-  "state": "complete",
-  "generated_utc": "2026-11-28T11:41:53.309135Z",
+  "task_id": "D154-DRAFT-OFFLINE-SCOPE-SIU2027",
+  "title": "D-154 draft: offline open-data scope, SIU 2027 interim output, three-person team, normal-control rule",
+  "state": "verification",
+  "generated_utc": "2026-12-11T12:42:25.529496Z",
   "repository": {
-    "head": "488cf6366b2297c6d999521e1e206230172b84d7",
-    "branch": "codex/d153-turkish-manifest-portability-fix",
+    "head": "f22bbddba4e4fffde01606607bed22c8020899fd",
+    "branch": "codex/d154-offline-scope-siu2027",
     "status_porcelain": [
       " M agent-handoffs/current.json",
-      " M p0-env/scripts/test-d148-publication-eol-portability.py",
-      " M p0-env/scripts/verify-d148-week13-turkish-guide.py"
+      " M research_decisions.md"
     ]
   },
   "canonical_sources": [
@@ -20,7 +19,7 @@
     },
     {
       "path": "research_decisions.md",
-      "sha256": "80691714f5cfb74e89408ee7ca1cac7f3289b26c140d540ecc2f0aa9b32bad9f"
+      "sha256": "5cc5e51b720112fba63d6766361455037228704d6ead2389f2332dbb6949e7a5"
     },
     {
       "path": "experiment_protocol.md",
@@ -56,16 +55,20 @@
     ]
   },
   "scope": [
-    "Normalize Week13 manifest self-hash through the declared CRLF-to-LF portable byte rule and cover it in the publication EOL regression test; no artifact, evidence, claim, runtime or submission change."
+    "Local edits to the D-154 Acik (draft) decision in research_decisions.md only; no data, model, LLM, runtime, external communication, upload or submission."
   ],
   "completed": [
-    "Native Windows Week13 verifier and D148 EOL portability regression both pass; only verifier, regression test and operational handoff changed."
+    "D-154 draft with scope, SIU 2027 interim target, team roles, analysis preregistration and gates; adviser/mentor process ended with mentor-derived validity gates retained (user-confirmed 2026-12-10).",
+    "RCAEval documentation inventory posted to issue 182 (2026-12-11): RE2 270 cases, inconsistent dataset license (CC BY 4.0 vs MIT), no separate fault-free runs.",
+    "Added user-selected normal-control rule (option B with fallback A, 2026-12-11): 60 pre-selected normal-role cases (seed 20261211, 20 per system) never used as positives, preconditions checked at G0a (separate runs, >=600 s pre-injection), fallback A labels false-alarm results exploratory.",
+    "Mentor policy verifier passes after the edit."
   ],
   "next_actions": [
-    "Commit, push, open and merge focused hotfix PR; then verify an LF checkout."
+    "Push the amendment to PR 180 only after explicit user confirmation.",
+    "Three team members review and accept D-154, including the proposed 600 s threshold."
   ],
   "open_questions": [
-    "None for D154; scientific and submission gates remain unchanged."
+    "Thesis ownership; EASE 2027 disposition; whether an institutional thesis requires an adviser."
   ],
   "verification": {
     "command": ".\\tools\\invoke-agent-handoff.ps1 verify",
