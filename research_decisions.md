@@ -3911,8 +3911,25 @@ or execution authority is created.
      - Her sistem için SLO sözleşmesi, manifestation sonuçları görülmeden versiyonlu dosya olarak
        dondurulur.
      - Pencere, gözlem ve ufuk D-006'dır (5 sn, 150 sn, 30 sn; 15 ve 60 sn duyarlılık).
-     - Bölme birimi D-007'ye göre bağımsız olaydır; normal kontroller bağımsız normal kayıtlardır,
-       fault vakalarının enjeksiyon öncesi kısımları bağımsız kontrol sayılmaz.
+     - Bölme birimi D-007'ye göre bağımsız olaydır. Bir fault vakasının enjeksiyon öncesi kısmı,
+       aynı vaka pozitif olarak da kullanılıyorsa bağımsız normal kontrol sayılmaz.
+     - **Normal kontrol kuralı (seçenek B, yedek A; kullanıcı seçimi `2026-12-11`):** RE2'de ayrı
+       hatasız koşu bulunmadığı için normal kontroller önceden rol ayrımıyla elde edilir.
+       - B: Manifestation etiketlemesinden önce, sabit tohum `20261211` ile, her sistemden 20 olmak
+         üzere 60 vaka fault tipine göre olabildiğince dengeli seçilir. Bu vakalar yalnız enjeksiyon
+         öncesi kısımlarıyla normal kontrol olarak kullanılır ve hiçbir zaman pozitif sayılmaz.
+         Kalan 210 vaka pozitif adayıdır. Rol listesi ve hash'i etiketlemeden önce commit edilir.
+         Rol ayrımı ile test ayrımı birlikte ve sistem bazında katmanlı yapılır; test kümesi her iki
+         rolden vaka içerir.
+       - B'nin ön koşulları (G0a'da veriyle doğrulanır, sonuçlara bakılmadan): (1) her vaka ayrı
+         bir koşudur; ardışık vakaların enjeksiyon öncesi dönemi önceki vakanın enjeksiyon sonrası
+         kaydıyla çakışmaz. (2) Her normal rol vakasında en az 600 sn kullanılabilir enjeksiyon
+         öncesi süre vardır (önerilen eşik; kabul sırasında onaylanır).
+       - A (yedek): ön koşullardan biri tutmazsa rol ayrımı yapılmaz, 270 vakanın tamamı pozitif
+         adayı olur. Enjeksiyon öncesi kısımlarla hesaplanan yanlış alarm sonuçları "keşif amaçlı;
+         D-064 normal kontrol koşulunu karşılamaz" olarak etiketlenir.
+       - Pozitif sayısı 60'ın altında kalırsa pozitif sonuçlar keşif amaçlı etiketlenir; normal
+         rol vakaları pozitif sayısını artırmak için geri alınmaz.
      - Test kümesi `2027-01-04` tarihinde ayrılır, hash'i kaydedilir ve `2027-03-05` tarihinde tezin
        tüm modelleri için bir kez açılır. SIU bildirisi test kümesini kullanmaz; yalnız geliştirme
        kümesinde olay bazlı çapraz doğrulama sonuçları raporlar.
@@ -3931,7 +3948,9 @@ or execution authority is created.
      bağımsız yeniden üretimiyle kısmen telafi edilir.
   5. **Karar kapıları:** G0a veri uygunluğu ve G0b erken sinyal (`2026-12-21`; 20 olaylık ön
      örnekte enjeksiyon ile ilk ihlal arası medyan süre 30 sn ufkun altındaysa iddia "kısa ufuklu
-     tespit" olarak adlandırılır, D-004), G1 veri dondurma (`2027-01-04`), G2 baseline dondurma
+     tespit" olarak adlandırılır, D-004; G0a ayrıca normal kontrol kuralındaki B ön koşullarını
+     denetler ve B ya da A seçimini kayda geçirir), G1 veri dondurma (`2027-01-04`; B seçildiyse
+     rol listesi hash'i dahil), G2 baseline dondurma
      (`2027-01-10`), G4 gönderim (`2027-01-29`), G5 tez model dondurma ve test açılışı
      (`2027-03-05`).
   6. **Hafif yönetişim:** Çevrimdışı analizde koşu bazlı ön kayıt ve kapanış kararları yerine bu
@@ -3945,21 +3964,30 @@ or execution authority is created.
   geçerlilik riski yüksek), yalnız EASE yolunu sürdürmek (katılım belirsiz, tez ilerlemez), yalnız
   Plan B bildirisi (konu uyumu zayıf, teze yeni katkı yok), SIU için test kümesini Ocak'ta açmak
   (tezin görülmemiş test ilkesini bozar), koşu bazlı ön kaydı çevrimdışı işe de uygulamak
-  (takvime sığmaz, yeni bilgi eklemez).
+  (takvime sığmaz, yeni bilgi eklemez). Normal kontrol için ayrıca: başka bir açık veri setinin
+  normal dönemleri (farklı sistem, RE2 modelinin yanlış alarmını ölçmez), kendi ortamında normal
+  koşular (canlı runtime gerektirir, takvime sığmaz) ve yanlış alarm iddiasını tamamen bırakmak
+  (RQ2'nin asıl sorusunu düşürür) reddedildi.
 - Ödünleşimler: açık veri başka bir ekibin başka bir ortamda ürettiği veridir; sonuçlar kendi ortamımıza
   genellenemez. Ani enjeksiyonlar erken sinyal içermeyebilir. SIU yalnız çapraz doğrulama sonucu
-  raporlar; bu, bağımsız test kadar güçlü değildir. Üç kişilik ekip koordinasyon yükü getirir.
+  raporlar; bu, bağımsız test kadar güçlü değildir. B yolu pozitif adayları 270'ten 210'a
+  düşürür; 60 pozitif için kalan vakaların en az yaklaşık %29'u manifestation üretmelidir.
+  Üç kişilik ekip koordinasyon yükü getirir.
 - Beklenen fayda: model, LLM ve RCA soruları canlı ortam kapılarını gevşetmeden açılır; test
   kümesi tezin tek değerlendirmesine saklanır; bağımsız yeniden üretim yazıdan önce yapılır.
 - Olası sınırlılıklar: danışman ve mentör olmadan kapsam, yöntem ve yazım kararları ekip dışından
   denetlenmez. Kurumsal bir tez teslimi danışman gerektiriyorsa Nisan tez hedefi bu karar
-  kapsamında güvence altında değildir. RCAEval lisansı, olay sayısı, kullanıcıya dönük metrik ve normal kayıt
-  içeriği henüz birincil kaynaktan doğrulanmadı. SIU koşulları `2026-12-10` tarihinde resmi siteden
+  kapsamında güvence altında değildir. RCAEval belgeleri `2026-12-11` tarihinde okundu (#182):
+  RE2'de 270 vaka var, veri lisansı kaynaklar arasında tutarsız (Zenodo CC BY 4.0, README ve
+  Hugging Face MIT) ve ayrı hatasız koşu yok. Örnekleme aralığı, kullanıcıya dönük metrik adları
+  ve enjeksiyon öncesi süre henüz veriyle doğrulanmadı. SIU koşulları `2026-12-10` tarihinde resmi siteden
   okundu ve "Planlandı" etiketlidir; gönderim öncesi yeniden doğrulanmalıdır.
 - Doğrulama/falsifikasyon: kabul öncesinde `p0-env/scripts/verify-mentor-feedback-policy.ps1`
   geçmelidir. Test kümesi hash'i G1'de kaydedilir; SIU bildirisinde test kümesinden türetilmiş bir
-  sayı bulunması, SLO dosyalarının manifestation sonuçlarından sonra değişmesi veya bir fault
-  vakasının enjeksiyon öncesi kısmının normal kontrol sayılması bu kararı ihlal eder.
+  sayı bulunması, SLO dosyalarının manifestation sonuçlarından sonra değişmesi, rol listesinin
+  etiketleme sonuçlarından sonra değişmesi, bir vakanın hem pozitif hem normal kontrol olarak
+  kullanılması veya A yolunda yanlış alarm sonucunun keşif etiketi olmadan raporlanması bu kararı
+  ihlal eder.
 - Kapsam/yetki: bu taslak yalnız yerel belge değişikliğidir. Kabul edilene kadar veri, model,
   LLM, dış iletişim, yükleme, gönderim, kayıt veya ödeme yetkisi vermez; canlı runtime yetkisi
   hiçbir koşulda vermez.

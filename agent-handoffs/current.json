@@ -1,16 +1,15 @@
 {
   "schema_version": 1,
   "task_id": "D154-DRAFT-OFFLINE-SCOPE-SIU2027",
-  "title": "D-154 draft: offline open-data scope, SIU 2027 interim output, three-person team, adviser/mentor process ended",
+  "title": "D-154 draft: offline open-data scope, SIU 2027 interim output, three-person team, normal-control rule",
   "state": "verification",
-  "generated_utc": "2026-12-10T19:33:00.160741Z",
+  "generated_utc": "2026-12-11T12:42:25.529496Z",
   "repository": {
-    "head": "2b339077e06a91daa7e25e4f996be5fbd8acc9bc",
+    "head": "f22bbddba4e4fffde01606607bed22c8020899fd",
     "branch": "codex/d154-offline-scope-siu2027",
     "status_porcelain": [
       " M agent-handoffs/current.json",
-      " M research_decisions.md",
-      "?? CLAUDE.md"
+      " M research_decisions.md"
     ]
   },
   "canonical_sources": [
@@ -20,7 +19,7 @@
     },
     {
       "path": "research_decisions.md",
-      "sha256": "94b42b1aad7efc28091ba6b634b2e10a8e243a6817320806505cfa9cb47d6438"
+      "sha256": "5cc5e51b720112fba63d6766361455037228704d6ead2389f2332dbb6949e7a5"
     },
     {
       "path": "experiment_protocol.md",
@@ -56,19 +55,20 @@
     ]
   },
   "scope": [
-    "Local edits to the D-154 Acik (draft) decision in research_decisions.md and the CLAUDE.md onboarding pointer only; no data, model, LLM, runtime, external communication, upload or submission."
+    "Local edits to the D-154 Acik (draft) decision in research_decisions.md only; no data, model, LLM, runtime, external communication, upload or submission."
   ],
   "completed": [
-    "Appended D-154 draft with scope, SIU 2027 interim target, team roles, analysis preregistration and G0a/G0b/G1/G2/G4/G5 gates.",
-    "Recorded the user's 2026-12-10 statement that the project no longer proceeds with adviser and mentors (D-154 item 4b); the user explicitly confirmed on 2026-12-10 that mentor-derived scientific validity gates remain binding team standards; adviser approvals replaced by written approval of the three team members.",
-    "Mentor policy and Week13 verifiers pass; verify-network-delay-headroom-decision-inputs.py fails its resources check, which does not read research_decisions.md and was not investigated."
+    "D-154 draft with scope, SIU 2027 interim target, team roles, analysis preregistration and gates; adviser/mentor process ended with mentor-derived validity gates retained (user-confirmed 2026-12-10).",
+    "RCAEval documentation inventory posted to issue 182 (2026-12-11): RE2 270 cases, inconsistent dataset license (CC BY 4.0 vs MIT), no separate fault-free runs.",
+    "Added user-selected normal-control rule (option B with fallback A, 2026-12-11): 60 pre-selected normal-role cases (seed 20261211, 20 per system) never used as positives, preconditions checked at G0a (separate runs, >=600 s pre-injection), fallback A labels false-alarm results exploratory.",
+    "Mentor policy verifier passes after the edit."
   ],
   "next_actions": [
-    "User approved commit, push and PR on 2026-12-10; merge is not approved.",
-    "Three team members review and accept D-154; then set status to Kabul edildi and record authors, order and thesis ownership."
+    "Push the amendment to PR 180 only after explicit user confirmation.",
+    "Three team members review and accept D-154, including the proposed 600 s threshold."
   ],
   "open_questions": [
-    "Whether an institutional thesis submission still requires an adviser; thesis ownership; EASE 2027 disposition."
+    "Thesis ownership; EASE 2027 disposition; whether an institutional thesis requires an adviser."
   ],
   "verification": {
     "command": ".\\tools\\invoke-agent-handoff.ps1 verify",
