@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "task_id": "D154-DRAFT-OFFLINE-SCOPE-SIU2027",
-  "title": "D-154 draft: offline open-data scope, SIU 2027 interim output, three-person team, normal-control rule, interim acceptance rule",
+  "title": "D-154 draft: offline open-data scope, SIU 2027 interim output, team, normal-control rule, interim acceptance, authorship",
   "state": "verification",
-  "generated_utc": "2026-12-13T17:16:57.749564Z",
+  "generated_utc": "2026-12-13T17:36:14.277070Z",
   "repository": {
-    "head": "177af03fcc863230e72065d7f2e45d961565cc4b",
+    "head": "59fbba2b9918d64f0c708907e48d36dd55fd59a9",
     "branch": "codex/d154-offline-scope-siu2027",
     "status_porcelain": [
       " M agent-handoffs/current.json",
@@ -20,7 +20,7 @@
     },
     {
       "path": "research_decisions.md",
-      "sha256": "691f429d3f11cb45340dbf6d3fe5a726dfe0f52ec23ab1bd1e9c5d36e3743a98"
+      "sha256": "e39172f6d4d626ec66009b7b34529eb94f6cc1bace2d1cbfb5822ecbb9f131f7"
     },
     {
       "path": "experiment_protocol.md",
@@ -59,16 +59,15 @@
     "Local edits to the D-154 Acik (draft) decision in research_decisions.md; untracked P9a literature draft under p0-env/artifacts/D154-SIU2027-PAPER/ (not part of this commit). No data, model, LLM, runtime, external communication, upload or submission."
   ],
   "completed": [
-    "D-154 draft with scope, SIU 2027 target, team roles, analysis preregistration, gates, adviser/mentor ending, normal-control rule B with fallback A.",
-    "Interim acceptance rule (user decision 2026-12-13): umutzaif may accept D-154 alone while teammates are at a competition; teammates ratify or object in writing before G1 (2027-01-04); G1 cannot pass without their ratification or objection.",
-    "P9a related-work draft and 10-entry BibTeX prepared (Crossref-verified); uncommitted."
+    "D-154 draft with scope, SIU target, roles, preregistration, gates, normal-control rule B/A and interim acceptance rule.",
+    "Author order (user decision 2026-12-13): Umut ZAIF, Egemen KORKMAZ, Selameddin TIRIT, Muhammed BAYKARA; thesis owner Umut ZAIF. Fourth author's role not yet defined."
   ],
   "next_actions": [
     "Push the amendment to PR 180 only after explicit user confirmation.",
-    "User accepts D-154 in writing, filling authors, order, thesis ownership, EASE disposition and the 600 s threshold."
+    "User accepts D-154 in writing after deciding EASE 2027 disposition, the 600 s threshold and the fourth author's role."
   ],
   "open_questions": [
-    "Thesis ownership; EASE 2027 disposition; whether an institutional thesis requires an adviser."
+    "Role and work packages of Muhammed BAYKARA; EASE 2027 disposition; whether an institutional thesis requires an adviser."
   ],
   "verification": {
     "command": ".\\tools\\invoke-agent-handoff.ps1 verify",

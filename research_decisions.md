@@ -3910,7 +3910,11 @@ or execution authority is created.
      `CikolataliPuding` (veri hattı, ML baseline'ları, şekiller) ve `selameddin` (literatür, eşik
      kuralı baseline'ı, şablon, bağımsız yeniden üretim). Her iş paketinin bir sahibi ve ayrı bir
      gözden geçireni vardır. Dış iletişim, repo daveti ve CMT gönderimi yalnız kullanıcı tarafından
-     yapılır. Yazar listesi, sırası ve tezin kime ait olduğu bu karar kabul edilirken yazılır.
+     yapılır.
+     - Yazar sırası (kullanıcı kararı `2026-12-13`): Umut ZAİF, Egemen KORKMAZ, Selameddin TİRİT,
+       Muhammed BAYKARA. Muhammed BAYKARA'nın rolü ve iş paketleri henüz tanımlanmadı.
+     - Tez sahibi (kullanıcı kararı `2026-12-13`): Umut ZAİF. Kurumsal tez tesliminin danışman
+       gerektirip gerektirmediği açık sorudur.
   4. **Analiz ön kaydı (veriye bakılmadan bağlayıcı):**
      - Pozitif etiket D-005 `failure_manifestation` anıdır; `injection_start` pozitif sayılmaz.
      - Her sistem için SLO sözleşmesi, manifestation sonuçları görülmeden versiyonlu dosya olarak
