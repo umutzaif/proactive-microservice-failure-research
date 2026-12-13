@@ -3887,8 +3887,13 @@ or execution authority is created.
 
 ## D-154 - Açık veri setiyle çevrimdışı tez kapsamı, SIU 2027 ara çıktısı ve üç kişilik ekip
 
-- Durum: **Açık (taslak, `2026-12-10`)**. Kullanıcının isteğiyle hazırlandı; kullanıcının ve iki
-  ekip üyesinin kabulünü bekliyor. Kabul edilene kadar veri indirme, ayrıştırma, etiketleme, model eğitimi,
+- Durum: **Açık (taslak, `2026-12-10`)**. Kullanıcının isteğiyle hazırlandı.
+- Kabul kuralı (kullanıcı kararı `2026-12-13`): iki ekip üyesi `2026-12-13` haftasında yarışmada
+  olduğu için D-154'ü kullanıcı (`umutzaif`) tek başına yazılı olarak kabul edebilir. Diğer iki üye
+  döndüklerinde, en geç G1'den (`2027-01-04`) önce, kabulü yazılı olarak onaylar veya belirli bir
+  maddeye itiraz eder. İtiraz edilen madde için yeni bir karar kaydı açılır; o ana kadar yapılan iş
+  ve kanıt silinmez, ancak itiraz edilen maddeye dayanan sonuçlar G1'den önce yeniden
+  değerlendirilir. Onay veya itiraz gelmeden G1 geçilmiş sayılmaz. Kabul edilene kadar veri indirme, ayrıştırma, etiketleme, model eğitimi,
   LLM çağrısı veya bildiri gönderimi yetkisi vermez.
 - Karar (önerilen):
   1. **Kapsam:** D-112'nin "feature/model/LLM/RCA yeni kapsam kararı olmadan gelecek çalışmadır"
@@ -3986,8 +3991,8 @@ or execution authority is created.
   geçmelidir. Test kümesi hash'i G1'de kaydedilir; SIU bildirisinde test kümesinden türetilmiş bir
   sayı bulunması, SLO dosyalarının manifestation sonuçlarından sonra değişmesi, rol listesinin
   etiketleme sonuçlarından sonra değişmesi, bir vakanın hem pozitif hem normal kontrol olarak
-  kullanılması veya A yolunda yanlış alarm sonucunun keşif etiketi olmadan raporlanması bu kararı
-  ihlal eder.
+  kullanılması, A yolunda yanlış alarm sonucunun keşif etiketi olmadan raporlanması veya G1'in
+  diğer iki üyenin yazılı onayı ya da itirazı kaydedilmeden geçilmiş sayılması bu kararı ihlal eder.
 - Kapsam/yetki: bu taslak yalnız yerel belge değişikliğidir. Kabul edilene kadar veri, model,
   LLM, dış iletişim, yükleme, gönderim, kayıt veya ödeme yetkisi vermez; canlı runtime yetkisi
   hiçbir koşulda vermez.
