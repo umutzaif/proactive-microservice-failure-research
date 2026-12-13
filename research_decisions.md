@@ -3887,15 +3887,16 @@ or execution authority is created.
 
 ## D-154 - Açık veri setiyle çevrimdışı tez kapsamı, SIU 2027 ara çıktısı ve üç kişilik ekip
 
-- Durum: **Açık (taslak, `2026-12-10`)**. Kullanıcının isteğiyle hazırlandı.
+- Durum: **Kabul edildi (`2026-12-13`, `umutzaif`; geçici kabul kuralına göre)**. Taslak
+  `2026-12-10` tarihinde kullanıcının isteğiyle hazırlandı. `CikolataliPuding` ve `selameddin`
+  onayı veya itirazı G1'den önce beklenmektedir.
 - Kabul kuralı (kullanıcı kararı `2026-12-13`): iki ekip üyesi `2026-12-13` haftasında yarışmada
   olduğu için D-154'ü kullanıcı (`umutzaif`) tek başına yazılı olarak kabul edebilir. Diğer iki üye
   döndüklerinde, en geç G1'den (`2027-01-04`) önce, kabulü yazılı olarak onaylar veya belirli bir
   maddeye itiraz eder. İtiraz edilen madde için yeni bir karar kaydı açılır; o ana kadar yapılan iş
   ve kanıt silinmez, ancak itiraz edilen maddeye dayanan sonuçlar G1'den önce yeniden
-  değerlendirilir. Onay veya itiraz gelmeden G1 geçilmiş sayılmaz. Kabul edilene kadar veri indirme, ayrıştırma, etiketleme, model eğitimi,
-  LLM çağrısı veya bildiri gönderimi yetkisi vermez.
-- Karar (önerilen):
+  değerlendirilir. Onay veya itiraz gelmeden G1 geçilmiş sayılmaz.
+- Karar:
   1. **Kapsam:** D-112'nin "feature/model/LLM/RCA yeni kapsam kararı olmadan gelecek çalışmadır"
      sınırı, yalnız **çevrimdışı açık veri** üzerinde açılır. Birincil aday RCAEval RE2'dir; uygunluğu
      G0a kapısında doğrulanır. Canlı ortam kapıları (D-063, D-064 canlı toplama koşulları, D-112,
@@ -3905,7 +3906,9 @@ or execution authority is created.
      (son tarih `2027-02-01` 23:59 TSİ, 4 sayfa, Türkçe, çift kör) ara bildiri olarak hazırlanır.
      Plan A: manifestation etiketli erken uyarı değerlendirmesi. Plan B (G0a geçilemezse): mevcut
      D-148 CPU bulgusunun Türkçe bildirisi. Aynı içerik değerlendirme sürerken EASE 2027'ye
-     gönderilmez; D-151 EASE yolunun akıbeti ayrı bir kararla kapatılır veya ertelenir.
+     gönderilmez. D-151 EASE 2027 yolu ertelenmiştir (kullanıcı kararı `2026-12-13`): SIU
+     değerlendirmesi sonuçlanana kadar EASE için uyarlama veya gönderim yapılmaz; yeniden açılması
+     yeni bir karar kaydı ve güncel resmi kaynak doğrulaması gerektirir.
   3. **Ekip:** Katkıcılar `umutzaif` (bilimsel sözleşme, etiketleme, yazım, gönderim),
      `CikolataliPuding` (veri hattı, ML baseline'ları, şekiller) ve `selameddin` (literatür, eşik
      kuralı baseline'ı, şablon, bağımsız yeniden üretim). Her iş paketinin bir sahibi ve ayrı bir
@@ -3936,7 +3939,8 @@ or execution authority is created.
        - B'nin ön koşulları (G0a'da veriyle doğrulanır, sonuçlara bakılmadan): (1) her vaka ayrı
          bir koşudur; ardışık vakaların enjeksiyon öncesi dönemi önceki vakanın enjeksiyon sonrası
          kaydıyla çakışmaz. (2) Her normal rol vakasında en az 600 sn kullanılabilir enjeksiyon
-         öncesi süre vardır (önerilen eşik; kabul sırasında onaylanır).
+         öncesi süre vardır (eşik kullanıcı tarafından `2026-12-13` tarihinde onaylandı; veriye
+         bakılmadan önce sabitlenmiştir).
        - A (yedek): ön koşullardan biri tutmazsa rol ayrımı yapılmaz, 270 vakanın tamamı pozitif
          adayı olur. Enjeksiyon öncesi kısımlarla hesaplanan yanlış alarm sonuçları "keşif amaçlı;
          D-064 normal kontrol koşulunu karşılamaz" olarak etiketlenir.
@@ -4000,6 +4004,8 @@ or execution authority is created.
   etiketleme sonuçlarından sonra değişmesi, bir vakanın hem pozitif hem normal kontrol olarak
   kullanılması, A yolunda yanlış alarm sonucunun keşif etiketi olmadan raporlanması veya G1'in
   diğer iki üyenin yazılı onayı ya da itirazı kaydedilmeden geçilmiş sayılması bu kararı ihlal eder.
-- Kapsam/yetki: bu taslak yalnız yerel belge değişikliğidir. Kabul edilene kadar veri, model,
-  LLM, dış iletişim, yükleme, gönderim, kayıt veya ödeme yetkisi vermez; canlı runtime yetkisi
-  hiçbir koşulda vermez.
+- Kapsam/yetki: kabul, yalnız RCAEval RE2 üzerinde çevrimdışı veri indirme, ayrıştırma,
+  manifestation etiketlemesi ve baseline model eğitimini, yukarıdaki kapılara bağlı olarak açar.
+  LLM çağrısı, dış iletişim, yükleme, bildiri gönderimi, kayıt veya ödeme her biri için ayrıca
+  açık kullanıcı onayı gerekir. Canlı runtime, fault injection veya yeni run ID yetkisi hiçbir
+  koşulda vermez.

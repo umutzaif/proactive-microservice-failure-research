@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "task_id": "D154-DRAFT-OFFLINE-SCOPE-SIU2027",
-  "title": "D-154 draft: offline open-data scope, SIU 2027 interim output, team, normal-control rule, interim acceptance, authorship",
-  "state": "verification",
-  "generated_utc": "2026-12-13T17:37:15.877559Z",
+  "task_id": "D154-ACCEPTED-OFFLINE-SCOPE-SIU2027",
+  "title": "D-154 accepted: offline RCAEval RE2 scope, SIU 2027 interim output",
+  "state": "planning",
+  "generated_utc": "2026-12-13T17:43:35.846886Z",
   "repository": {
-    "head": "2b617d81e424c50dfe92687e5dba738175b7025c",
+    "head": "98034f303ee6034dd7bed3d20fa29f571d01489d",
     "branch": "codex/d154-offline-scope-siu2027",
     "status_porcelain": [
       " M agent-handoffs/current.json",
@@ -20,7 +20,7 @@
     },
     {
       "path": "research_decisions.md",
-      "sha256": "fb7ce02e3df5c63fef9cdf8c1d890b31d5254f99f3b7c827d0d4c0864ebc8a73"
+      "sha256": "1ff042888970faab3e654c8171d3cd3d8224d968c9fbe616b8813a5898055eee"
     },
     {
       "path": "experiment_protocol.md",
@@ -56,18 +56,18 @@
     ]
   },
   "scope": [
-    "Local edits to the D-154 Acik (draft) decision in research_decisions.md; untracked P9a literature draft under p0-env/artifacts/D154-SIU2027-PAPER/ (not part of this commit). No data, model, LLM, runtime, external communication, upload or submission."
+    "D-154 accepted by umutzaif on 2026-12-13 under the interim acceptance rule. Opens offline RCAEval RE2 download, parsing, manifestation labelling and baseline training subject to gates G0a-G5. LLM calls, external communication, upload, submission, registration and payment need separate explicit approval. Never live runtime, fault injection or new run IDs."
   ],
   "completed": [
-    "D-154 draft with scope, SIU target, roles, preregistration, gates, normal-control rule B/A and interim acceptance rule.",
-    "Author order and thesis owner recorded (2026-12-13); fourth author Muhammed BAYKARA is an external contributor: not a team member, no acceptance vote, no work package, no repo invite, contribution type recorded before G4, no adviser/mentor role."
+    "D-154 accepted (2026-12-13): EASE 2027 path deferred until SIU outcome; 600 s pre-injection threshold for normal-role cases approved before looking at data.",
+    "Author order, thesis owner and external-contributor status of the fourth author recorded."
   ],
   "next_actions": [
-    "Push the amendments to PR 180 only after explicit user confirmation.",
-    "User accepts D-154 in writing after deciding EASE 2027 disposition and the 600 s threshold."
+    "Push acceptance commit to PR 180 only after explicit user confirmation; merge needs separate approval.",
+    "G0a (2026-12-21): download RE2-SS and verify sampling interval, user-facing latency/error columns, pre-injection length, root-cause label file and separate-run condition."
   ],
   "open_questions": [
-    "EASE 2027 disposition; whether an institutional thesis requires an adviser."
+    "CikolataliPuding and selameddin ratification or objection before G1 (2027-01-04); whether an institutional thesis requires an adviser."
   ],
   "verification": {
     "command": ".\\tools\\invoke-agent-handoff.ps1 verify",
