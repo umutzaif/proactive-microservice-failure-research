@@ -3,9 +3,9 @@
   "task_id": "D154-DRAFT-OFFLINE-SCOPE-SIU2027",
   "title": "D-154 draft: offline open-data scope, SIU 2027 interim output, team, normal-control rule, interim acceptance, authorship",
   "state": "verification",
-  "generated_utc": "2026-12-13T17:36:14.277070Z",
+  "generated_utc": "2026-12-13T17:37:15.877559Z",
   "repository": {
-    "head": "59fbba2b9918d64f0c708907e48d36dd55fd59a9",
+    "head": "2b617d81e424c50dfe92687e5dba738175b7025c",
     "branch": "codex/d154-offline-scope-siu2027",
     "status_porcelain": [
       " M agent-handoffs/current.json",
@@ -20,7 +20,7 @@
     },
     {
       "path": "research_decisions.md",
-      "sha256": "e39172f6d4d626ec66009b7b34529eb94f6cc1bace2d1cbfb5822ecbb9f131f7"
+      "sha256": "fb7ce02e3df5c63fef9cdf8c1d890b31d5254f99f3b7c827d0d4c0864ebc8a73"
     },
     {
       "path": "experiment_protocol.md",
@@ -60,14 +60,14 @@
   ],
   "completed": [
     "D-154 draft with scope, SIU target, roles, preregistration, gates, normal-control rule B/A and interim acceptance rule.",
-    "Author order (user decision 2026-12-13): Umut ZAIF, Egemen KORKMAZ, Selameddin TIRIT, Muhammed BAYKARA; thesis owner Umut ZAIF. Fourth author's role not yet defined."
+    "Author order and thesis owner recorded (2026-12-13); fourth author Muhammed BAYKARA is an external contributor: not a team member, no acceptance vote, no work package, no repo invite, contribution type recorded before G4, no adviser/mentor role."
   ],
   "next_actions": [
-    "Push the amendment to PR 180 only after explicit user confirmation.",
-    "User accepts D-154 in writing after deciding EASE 2027 disposition, the 600 s threshold and the fourth author's role."
+    "Push the amendments to PR 180 only after explicit user confirmation.",
+    "User accepts D-154 in writing after deciding EASE 2027 disposition and the 600 s threshold."
   ],
   "open_questions": [
-    "Role and work packages of Muhammed BAYKARA; EASE 2027 disposition; whether an institutional thesis requires an adviser."
+    "EASE 2027 disposition; whether an institutional thesis requires an adviser."
   ],
   "verification": {
     "command": ".\\tools\\invoke-agent-handoff.ps1 verify",

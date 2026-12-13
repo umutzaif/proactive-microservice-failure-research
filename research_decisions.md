@@ -3912,7 +3912,10 @@ or execution authority is created.
      gözden geçireni vardır. Dış iletişim, repo daveti ve CMT gönderimi yalnız kullanıcı tarafından
      yapılır.
      - Yazar sırası (kullanıcı kararı `2026-12-13`): Umut ZAİF, Egemen KORKMAZ, Selameddin TİRİT,
-       Muhammed BAYKARA. Muhammed BAYKARA'nın rolü ve iş paketleri henüz tanımlanmadı.
+       Muhammed BAYKARA. Muhammed BAYKARA dış katkıcıdır (kullanıcı kararı
+       `2026-12-13`): ekip üyesi değildir, D-154 kabulüne katılmaz, iş paketi sahibi değildir ve
+       depoya davet edilmez. Yazarlığı gerektiren katkının türü G4'ten (`2027-01-29`) önce yazılı
+       olarak kaydedilir; danışmanlık veya mentörlük rolü üstlenmez.
      - Tez sahibi (kullanıcı kararı `2026-12-13`): Umut ZAİF. Kurumsal tez tesliminin danışman
        gerektirip gerektirmediği açık sorudur.
   4. **Analiz ön kaydı (veriye bakılmadan bağlayıcı):**
