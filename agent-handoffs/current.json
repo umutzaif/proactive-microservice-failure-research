@@ -1,16 +1,17 @@
 {
   "schema_version": 1,
-  "task_id": "D154-ACCEPTED-OFFLINE-SCOPE-SIU2027",
-  "title": "D-154 accepted: offline RCAEval RE2 scope, SIU 2027 interim output",
-  "state": "planning",
-  "generated_utc": "2026-12-13T17:43:35.846886Z",
+  "task_id": "D154-G0A-RE2-STRUCTURAL",
+  "title": "D-154 G0a structural check on RCAEval RE2 (SS, OB, TT)",
+  "state": "verification",
+  "generated_utc": "2026-12-15T08:42:19.191168Z",
   "repository": {
-    "head": "98034f303ee6034dd7bed3d20fa29f571d01489d",
+    "head": "c2b1ef434f3df4c4192376afc60913e6e3152d24",
     "branch": "codex/d154-offline-scope-siu2027",
     "status_porcelain": [
       " M agent-handoffs/current.json",
       " M research_decisions.md",
-      "?? p0-env/artifacts/D154-SIU2027-PAPER/"
+      "?? p0-env/artifacts/D154-SIU2027-PAPER/",
+      "?? p0-env/scripts/d154-g0a-re2-inventory.py"
     ]
   },
   "canonical_sources": [
@@ -20,7 +21,7 @@
     },
     {
       "path": "research_decisions.md",
-      "sha256": "1ff042888970faab3e654c8171d3cd3d8224d968c9fbe616b8813a5898055eee"
+      "sha256": "769d3ecbfcf0ab408ed8fb1e04241630051d1049db71c4eca57fc3b2229c197d"
     },
     {
       "path": "experiment_protocol.md",
@@ -56,18 +57,19 @@
     ]
   },
   "scope": [
-    "D-154 accepted by umutzaif on 2026-12-13 under the interim acceptance rule. Opens offline RCAEval RE2 download, parsing, manifestation labelling and baseline training subject to gates G0a-G5. LLM calls, external communication, upload, submission, registration and payment need separate explicit approval. Never live runtime, fault injection or new run IDs."
+    "Offline RCAEval RE2 download (md5-verified) and structural inventory only; data kept outside the repo under C:/Users/Asus-PC/Documents/pmfr-open-data and D:/pmfr-open-data. No post-injection metric values read; no SLO, labelling, model, LLM, runtime, external communication, upload or submission."
   ],
   "completed": [
-    "D-154 accepted (2026-12-13): EASE 2027 path deferred until SIU outcome; 600 s pre-injection threshold for normal-role cases approved before looking at data.",
-    "Author order, thesis owner and external-contributor status of the fourth author recorded."
+    "RE2-SS, RE2-OB, RE2-TT downloaded from Zenodo 14590730; md5 matched.",
+    "G0a inventory: 270 cases, 1 s sampling, 720 s pre-injection everywhere (precondition 2 met); precondition 1 met in OB and TT, one SS overlap orders_disk/1->2 (311 s).",
+    "User decision 2026-12-15: keep option B and exclude RE2-SS/orders_disk/2 from the normal-role pool as a recorded protocol deviation."
   ],
   "next_actions": [
-    "Push acceptance commit to PR 180 only after explicit user confirmation; merge needs separate approval.",
-    "G0a (2026-12-21): download RE2-SS and verify sampling interval, user-facing latency/error columns, pre-injection length, root-cause label file and separate-run condition."
+    "Commit inventory script, G0a outputs and D-154 update only after explicit user approval.",
+    "P3: define latency-based SLO files per entry service and freeze them before any post-injection value is read; then G0b."
   ],
   "open_questions": [
-    "CikolataliPuding and selameddin ratification or objection before G1 (2027-01-04); whether an institutional thesis requires an adviser."
+    "CikolataliPuding and selameddin ratification of D-154 before G1 (2027-01-04)."
   ],
   "verification": {
     "command": ".\\tools\\invoke-agent-handoff.ps1 verify",

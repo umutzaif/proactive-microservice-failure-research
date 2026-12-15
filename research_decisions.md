@@ -3946,6 +3946,26 @@ or execution authority is created.
          D-064 normal kontrol koşulunu karşılamaz" olarak etiketlenir.
        - Pozitif sayısı 60'ın altında kalırsa pozitif sonuçlar keşif amaçlı etiketlenir; normal
          rol vakaları pozitif sayısını artırmak için geri alınmaz.
+     - **G0a yapısal sonucu ve protokol sapması (`2026-12-15`):** Zenodo 14590730'dan indirilen
+       RE2-SS, RE2-OB ve RE2-TT zip'leri yayımlanmış md5 değerleriyle eşleşti.
+       `p0-env/scripts/d154-g0a-re2-inventory.py` yalnız yapıyı ve enjeksiyon öncesi değerleri
+       okudu; enjeksiyon sonrası metrik değerleri okunmadı. Çıktılar
+       `p0-env/artifacts/D154-SIU2027-PAPER/g0a/` altındadır. Bulgular: 270 vaka, 1 sn örnekleme,
+       her vakada 720 sn enjeksiyon öncesi veri (ön koşul 2 her üç sistemde sağlandı). Ön koşul 1
+       OB ve TT'de sağlandı; SS'de tek ihlal var: `orders_disk/2` kaydı `orders_disk/1`
+       enjeksiyonundan sonra başlıyor ve 311 sn örtüşüyor.
+       - Sapma (kullanıcı kararı `2026-12-15`): ihlal tek vakalık bir veri kusuru olduğu için A'ya
+         geçilmez; B uygulanır ve `RE2-SS/orders_disk/2` normal rol havuzundan dışlanır (pozitif
+         adayı olarak kalabilir). Bu sapma, rol seçimi, SLO tanımı ve manifestation etiketlemesinden
+         önce yalnız yapısal bir bulguya dayanarak kaydedilmiştir ve bildiride açıkça raporlanır.
+         Ön koşul metni ihlal düzeyini ayırmadığı için sapma niteliğindedir; kuralın kendisi
+         değiştirilmez.
+       - P3 için girdi: kullanıcıya dönük hata sütunu (`<giriş>_error`) SS'de 23, OB'de 12, TT'de 3
+         vakada yoktur; SLO tanımı gecikme sütunlarına dayanmalıdır. OB'de `checkoutservice_cpu/2`
+         (209 sn) ve `checkoutservice_mem/2` (283 sn) vakalarının enjeksiyon sonrası kaydı kısadır.
+         Giriş servisleri: SS `front-end`, OB `frontend`, TT `ts-ui-dashboard`.
+       - G0b (erken sinyal) SLO dosyaları dondurulduktan sonra ayrıca değerlendirilir; G0a
+         sonucu G0b'yi geçilmiş saymaz.
      - Test kümesi `2027-01-04` tarihinde ayrılır, hash'i kaydedilir ve `2027-03-05` tarihinde tezin
        tüm modelleri için bir kez açılır. SIU bildirisi test kümesini kullanmaz; yalnız geliştirme
        kümesinde olay bazlı çapraz doğrulama sonuçları raporlar.
