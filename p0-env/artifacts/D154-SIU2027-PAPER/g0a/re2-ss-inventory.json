@@ -1,0 +1,2578 @@
+{
+  "system": "RE2-SS",
+  "entry_service": "front-end",
+  "skipped_dirs": [],
+  "n_cases": 90,
+  "faults": [
+    "cpu",
+    "delay",
+    "disk",
+    "loss",
+    "mem",
+    "socket"
+  ],
+  "services": [
+    "carts",
+    "catalogue",
+    "orders",
+    "payment",
+    "user"
+  ],
+  "step_median_s_values": [
+    1.0
+  ],
+  "step_max_s_max": 1.0,
+  "pre_injection_s": {
+    "min": 720.0,
+    "median": 720.0,
+    "max": 720.0
+  },
+  "cases_pre_ge_600s": 90,
+  "post_injection_s": {
+    "min": 720.0,
+    "max": 720.0
+  },
+  "user_cols_missing_any_case": [
+    "front-end_error"
+  ],
+  "pre_missing_frac_max": {
+    "front-end_latency-50": 0.2708333333333333,
+    "front-end_latency-90": 0.2708333333333333,
+    "front-end_error": 1.0,
+    "front-end_workload": 0
+  },
+  "cases_with_empty_time_rows": 0,
+  "n_overlaps": 1,
+  "overlaps": [
+    {
+      "case": "orders_disk/2",
+      "prev": "orders_disk/1",
+      "overlap_s": 311.0,
+      "cur_start_before_prev_inject": false
+    }
+  ],
+  "precondition_1_separate_runs": false,
+  "precondition_2_pre_ge_600s_all": true,
+  "cases": [
+    {
+      "case": "carts_cpu/1",
+      "root_cause_service": "carts",
+      "fault": "cpu",
+      "inject_time": 1705596179,
+      "start": 1705595459.0,
+      "end": 1705596899.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_cpu/1",
+      "root_cause_service": "catalogue",
+      "fault": "cpu",
+      "inject_time": 1705600751,
+      "start": 1705600031.0,
+      "end": 1705601471.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.2125,
+        "front-end_latency-90": 0.2125,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_loss/1",
+      "root_cause_service": "catalogue",
+      "fault": "loss",
+      "inject_time": 1705602312,
+      "start": 1705601592.0,
+      "end": 1705603032.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_cpu/1",
+      "root_cause_service": "orders",
+      "fault": "cpu",
+      "inject_time": 1705605431,
+      "start": 1705604711.0,
+      "end": 1705606151.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_loss/1",
+      "root_cause_service": "orders",
+      "fault": "loss",
+      "inject_time": 1705607010,
+      "start": 1705606290.0,
+      "end": 1705607730.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_cpu/1",
+      "root_cause_service": "payment",
+      "fault": "cpu",
+      "inject_time": 1705610176,
+      "start": 1705609456.0,
+      "end": 1705610896.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_loss/1",
+      "root_cause_service": "payment",
+      "fault": "loss",
+      "inject_time": 1705611754,
+      "start": 1705611034.0,
+      "end": 1705612474.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_cpu/1",
+      "root_cause_service": "user",
+      "fault": "cpu",
+      "inject_time": 1705614889,
+      "start": 1705614169.0,
+      "end": 1705615609.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.2013888888888889,
+        "front-end_latency-90": 0.2013888888888889,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_loss/1",
+      "root_cause_service": "user",
+      "fault": "loss",
+      "inject_time": 1705616460,
+      "start": 1705615740.0,
+      "end": 1705617180.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_socket/1",
+      "root_cause_service": "carts",
+      "fault": "socket",
+      "inject_time": 1705632937,
+      "start": 1705632217.0,
+      "end": 1705633657.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_disk/1",
+      "root_cause_service": "catalogue",
+      "fault": "disk",
+      "inject_time": 1705636944,
+      "start": 1705636224.0,
+      "end": 1705637664.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_socket/1",
+      "root_cause_service": "catalogue",
+      "fault": "socket",
+      "inject_time": 1705638535,
+      "start": 1705637815.0,
+      "end": 1705639255.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_delay/1",
+      "root_cause_service": "catalogue",
+      "fault": "delay",
+      "inject_time": 1705640134,
+      "start": 1705639414.0,
+      "end": 1705640854.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_socket/1",
+      "root_cause_service": "orders",
+      "fault": "socket",
+      "inject_time": 1705643392,
+      "start": 1705642672.0,
+      "end": 1705644112.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_delay/1",
+      "root_cause_service": "orders",
+      "fault": "delay",
+      "inject_time": 1705644992,
+      "start": 1705644272.0,
+      "end": 1705645712.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_disk/1",
+      "root_cause_service": "payment",
+      "fault": "disk",
+      "inject_time": 1705647420,
+      "start": 1705646700.0,
+      "end": 1705648140.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_socket/1",
+      "root_cause_service": "payment",
+      "fault": "socket",
+      "inject_time": 1705649020,
+      "start": 1705648300.0,
+      "end": 1705649740.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_delay/1",
+      "root_cause_service": "payment",
+      "fault": "delay",
+      "inject_time": 1705650625,
+      "start": 1705649905.0,
+      "end": 1705651345.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_disk/1",
+      "root_cause_service": "user",
+      "fault": "disk",
+      "inject_time": 1705653041,
+      "start": 1705652321.0,
+      "end": 1705653761.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.020833333333333332,
+        "front-end_latency-90": 0.020833333333333332,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_socket/1",
+      "root_cause_service": "user",
+      "fault": "socket",
+      "inject_time": 1705654636,
+      "start": 1705653916.0,
+      "end": 1705655356.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_delay/1",
+      "root_cause_service": "user",
+      "fault": "delay",
+      "inject_time": 1705656234,
+      "start": 1705655514.0,
+      "end": 1705656954.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_delay/1",
+      "root_cause_service": "carts",
+      "fault": "delay",
+      "inject_time": 1705662624,
+      "start": 1705661904.0,
+      "end": 1705663344.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_loss/1",
+      "root_cause_service": "carts",
+      "fault": "loss",
+      "inject_time": 1705664209,
+      "start": 1705663489.0,
+      "end": 1705664929.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_cpu/2",
+      "root_cause_service": "carts",
+      "fault": "cpu",
+      "inject_time": 1705676689,
+      "start": 1705675969.0,
+      "end": 1705677409.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_cpu/3",
+      "root_cause_service": "carts",
+      "fault": "cpu",
+      "inject_time": 1705678280,
+      "start": 1705677560.0,
+      "end": 1705679000.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_mem/2",
+      "root_cause_service": "carts",
+      "fault": "mem",
+      "inject_time": 1705679876,
+      "start": 1705679156.0,
+      "end": 1705680596.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_mem/3",
+      "root_cause_service": "carts",
+      "fault": "mem",
+      "inject_time": 1705681731,
+      "start": 1705681011.0,
+      "end": 1705682451.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_disk/2",
+      "root_cause_service": "carts",
+      "fault": "disk",
+      "inject_time": 1705683324,
+      "start": 1705682604.0,
+      "end": 1705684044.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_cpu/2",
+      "root_cause_service": "catalogue",
+      "fault": "cpu",
+      "inject_time": 1705697873,
+      "start": 1705697153.0,
+      "end": 1705698593.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.2708333333333333,
+        "front-end_latency-90": 0.2708333333333333,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_cpu/3",
+      "root_cause_service": "catalogue",
+      "fault": "cpu",
+      "inject_time": 1705699341,
+      "start": 1705698621.0,
+      "end": 1705700061.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_mem/2",
+      "root_cause_service": "catalogue",
+      "fault": "mem",
+      "inject_time": 1705700811,
+      "start": 1705700091.0,
+      "end": 1705701531.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_mem/3",
+      "root_cause_service": "catalogue",
+      "fault": "mem",
+      "inject_time": 1705702279,
+      "start": 1705701559.0,
+      "end": 1705702999.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_disk/2",
+      "root_cause_service": "catalogue",
+      "fault": "disk",
+      "inject_time": 1705704008,
+      "start": 1705703288.0,
+      "end": 1705704728.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_disk/3",
+      "root_cause_service": "catalogue",
+      "fault": "disk",
+      "inject_time": 1705705477,
+      "start": 1705704757.0,
+      "end": 1705706197.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_socket/2",
+      "root_cause_service": "catalogue",
+      "fault": "socket",
+      "inject_time": 1705706946,
+      "start": 1705706226.0,
+      "end": 1705707666.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_socket/3",
+      "root_cause_service": "catalogue",
+      "fault": "socket",
+      "inject_time": 1705708414,
+      "start": 1705707694.0,
+      "end": 1705709134.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_delay/2",
+      "root_cause_service": "catalogue",
+      "fault": "delay",
+      "inject_time": 1705709883,
+      "start": 1705709163.0,
+      "end": 1705710603.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_delay/3",
+      "root_cause_service": "catalogue",
+      "fault": "delay",
+      "inject_time": 1705711624,
+      "start": 1705710904.0,
+      "end": 1705712344.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_loss/2",
+      "root_cause_service": "catalogue",
+      "fault": "loss",
+      "inject_time": 1705713092,
+      "start": 1705712372.0,
+      "end": 1705713812.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_loss/3",
+      "root_cause_service": "catalogue",
+      "fault": "loss",
+      "inject_time": 1705714561,
+      "start": 1705713841.0,
+      "end": 1705715281.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_disk/3",
+      "root_cause_service": "carts",
+      "fault": "disk",
+      "inject_time": 1705720322,
+      "start": 1705719602.0,
+      "end": 1705721042.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_socket/2",
+      "root_cause_service": "carts",
+      "fault": "socket",
+      "inject_time": 1705721929,
+      "start": 1705721209.0,
+      "end": 1705722649.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_socket/3",
+      "root_cause_service": "carts",
+      "fault": "socket",
+      "inject_time": 1705723534,
+      "start": 1705722814.0,
+      "end": 1705724254.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_delay/2",
+      "root_cause_service": "carts",
+      "fault": "delay",
+      "inject_time": 1705725124,
+      "start": 1705724404.0,
+      "end": 1705725844.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_delay/3",
+      "root_cause_service": "carts",
+      "fault": "delay",
+      "inject_time": 1705726713,
+      "start": 1705725993.0,
+      "end": 1705727433.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_loss/2",
+      "root_cause_service": "carts",
+      "fault": "loss",
+      "inject_time": 1705728673,
+      "start": 1705727953.0,
+      "end": 1705729393.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_loss/3",
+      "root_cause_service": "carts",
+      "fault": "loss",
+      "inject_time": 1705730263,
+      "start": 1705729543.0,
+      "end": 1705730983.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.4597222222222222,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_cpu/2",
+      "root_cause_service": "orders",
+      "fault": "cpu",
+      "inject_time": 1705731846,
+      "start": 1705731126.0,
+      "end": 1705732566.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_cpu/3",
+      "root_cause_service": "orders",
+      "fault": "cpu",
+      "inject_time": 1705733437,
+      "start": 1705732717.0,
+      "end": 1705734157.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_mem/2",
+      "root_cause_service": "orders",
+      "fault": "mem",
+      "inject_time": 1705735025,
+      "start": 1705734305.0,
+      "end": 1705735745.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_mem/3",
+      "root_cause_service": "orders",
+      "fault": "mem",
+      "inject_time": 1705736994,
+      "start": 1705736274.0,
+      "end": 1705737714.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_socket/2",
+      "root_cause_service": "orders",
+      "fault": "socket",
+      "inject_time": 1705740236,
+      "start": 1705739516.0,
+      "end": 1705740956.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_socket/3",
+      "root_cause_service": "orders",
+      "fault": "socket",
+      "inject_time": 1705741830,
+      "start": 1705741110.0,
+      "end": 1705742550.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_delay/2",
+      "root_cause_service": "orders",
+      "fault": "delay",
+      "inject_time": 1705743799,
+      "start": 1705743079.0,
+      "end": 1705744519.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_delay/3",
+      "root_cause_service": "orders",
+      "fault": "delay",
+      "inject_time": 1705745388,
+      "start": 1705744668.0,
+      "end": 1705746108.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_loss/2",
+      "root_cause_service": "orders",
+      "fault": "loss",
+      "inject_time": 1705746979,
+      "start": 1705746259.0,
+      "end": 1705747699.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.04583333333333333,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_loss/3",
+      "root_cause_service": "orders",
+      "fault": "loss",
+      "inject_time": 1705748572,
+      "start": 1705747852.0,
+      "end": 1705749292.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_cpu/2",
+      "root_cause_service": "payment",
+      "fault": "cpu",
+      "inject_time": 1705753762,
+      "start": 1705753042.0,
+      "end": 1705754482.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_cpu/3",
+      "root_cause_service": "payment",
+      "fault": "cpu",
+      "inject_time": 1705755357,
+      "start": 1705754637.0,
+      "end": 1705756077.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_mem/2",
+      "root_cause_service": "payment",
+      "fault": "mem",
+      "inject_time": 1705756954,
+      "start": 1705756234.0,
+      "end": 1705757674.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_mem/3",
+      "root_cause_service": "payment",
+      "fault": "mem",
+      "inject_time": 1705758542,
+      "start": 1705757822.0,
+      "end": 1705759262.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_disk/2",
+      "root_cause_service": "payment",
+      "fault": "disk",
+      "inject_time": 1705760513,
+      "start": 1705759793.0,
+      "end": 1705761233.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_disk/3",
+      "root_cause_service": "payment",
+      "fault": "disk",
+      "inject_time": 1705762102,
+      "start": 1705761382.0,
+      "end": 1705762822.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_socket/2",
+      "root_cause_service": "payment",
+      "fault": "socket",
+      "inject_time": 1705763692,
+      "start": 1705762972.0,
+      "end": 1705764412.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_socket/3",
+      "root_cause_service": "payment",
+      "fault": "socket",
+      "inject_time": 1705765284,
+      "start": 1705764564.0,
+      "end": 1705766004.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_delay/2",
+      "root_cause_service": "payment",
+      "fault": "delay",
+      "inject_time": 1705766874,
+      "start": 1705766154.0,
+      "end": 1705767594.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_delay/3",
+      "root_cause_service": "payment",
+      "fault": "delay",
+      "inject_time": 1705768845,
+      "start": 1705768125.0,
+      "end": 1705769565.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_loss/2",
+      "root_cause_service": "payment",
+      "fault": "loss",
+      "inject_time": 1705770439,
+      "start": 1705769719.0,
+      "end": 1705771159.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.10416666666666667,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_loss/3",
+      "root_cause_service": "payment",
+      "fault": "loss",
+      "inject_time": 1705773928,
+      "start": 1705773208.0,
+      "end": 1705774648.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 1.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_cpu/2",
+      "root_cause_service": "user",
+      "fault": "cpu",
+      "inject_time": 1705778631,
+      "start": 1705777911.0,
+      "end": 1705779351.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.20555555555555555,
+        "front-end_latency-90": 0.20555555555555555,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_cpu/3",
+      "root_cause_service": "user",
+      "fault": "cpu",
+      "inject_time": 1705780240,
+      "start": 1705779520.0,
+      "end": 1705780960.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_mem/2",
+      "root_cause_service": "user",
+      "fault": "mem",
+      "inject_time": 1705782233,
+      "start": 1705781513.0,
+      "end": 1705782953.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_mem/3",
+      "root_cause_service": "user",
+      "fault": "mem",
+      "inject_time": 1705783825,
+      "start": 1705783105.0,
+      "end": 1705784545.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_disk/2",
+      "root_cause_service": "user",
+      "fault": "disk",
+      "inject_time": 1705785441,
+      "start": 1705784721.0,
+      "end": 1705786161.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_disk/3",
+      "root_cause_service": "user",
+      "fault": "disk",
+      "inject_time": 1705787036,
+      "start": 1705786316.0,
+      "end": 1705787756.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_socket/2",
+      "root_cause_service": "user",
+      "fault": "socket",
+      "inject_time": 1705788652,
+      "start": 1705787932.0,
+      "end": 1705789372.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_socket/3",
+      "root_cause_service": "user",
+      "fault": "socket",
+      "inject_time": 1705790633,
+      "start": 1705789913.0,
+      "end": 1705791353.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_delay/2",
+      "root_cause_service": "user",
+      "fault": "delay",
+      "inject_time": 1705792232,
+      "start": 1705791512.0,
+      "end": 1705792952.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_delay/3",
+      "root_cause_service": "user",
+      "fault": "delay",
+      "inject_time": 1705793827,
+      "start": 1705793107.0,
+      "end": 1705794547.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [
+        "front-end_error"
+      ],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_loss/2",
+      "root_cause_service": "user",
+      "fault": "loss",
+      "inject_time": 1705795419,
+      "start": 1705794699.0,
+      "end": 1705796139.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.09166666666666666,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_loss/3",
+      "root_cause_service": "user",
+      "fault": "loss",
+      "inject_time": 1705796990,
+      "start": 1705796270.0,
+      "end": 1705797710.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.015277777777777777,
+        "front-end_latency-90": 0.015277777777777777,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_disk/1",
+      "root_cause_service": "carts",
+      "fault": "disk",
+      "inject_time": 1705817948,
+      "start": 1705817228.0,
+      "end": 1705818668.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "catalogue_mem/1",
+      "root_cause_service": "catalogue",
+      "fault": "mem",
+      "inject_time": 1705819416,
+      "start": 1705818696.0,
+      "end": 1705820136.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_mem/1",
+      "root_cause_service": "orders",
+      "fault": "mem",
+      "inject_time": 1705820883,
+      "start": 1705820163.0,
+      "end": 1705821603.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_disk/1",
+      "root_cause_service": "orders",
+      "fault": "disk",
+      "inject_time": 1705822351,
+      "start": 1705821631.0,
+      "end": 1705823071.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_disk/2",
+      "root_cause_service": "orders",
+      "fault": "disk",
+      "inject_time": 1705823480,
+      "start": 1705822760.0,
+      "end": 1705824200.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.03611111111111111,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "payment_mem/1",
+      "root_cause_service": "payment",
+      "fault": "mem",
+      "inject_time": 1705824978,
+      "start": 1705824258.0,
+      "end": 1705825698.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "user_mem/1",
+      "root_cause_service": "user",
+      "fault": "mem",
+      "inject_time": 1705826446,
+      "start": 1705825726.0,
+      "end": 1705827166.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "carts_mem/1",
+      "root_cause_service": "carts",
+      "fault": "mem",
+      "inject_time": 1705845578,
+      "start": 1705844858.0,
+      "end": 1705846298.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    },
+    {
+      "case": "orders_disk/3",
+      "root_cause_service": "orders",
+      "fault": "disk",
+      "inject_time": 1705848483,
+      "start": 1705847763.0,
+      "end": 1705849203.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "front-end_error",
+        "front-end_latency-50",
+        "front-end_latency-90",
+        "front-end_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "front-end_latency-50": 0.0,
+        "front-end_latency-90": 0.0,
+        "front-end_error": 0.0,
+        "front-end_workload": 0.0
+      }
+    }
+  ]
+}

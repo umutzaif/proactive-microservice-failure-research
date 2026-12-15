@@ -1,0 +1,2571 @@
+{
+  "system": "RE2-TT",
+  "entry_service": "ts-ui-dashboard",
+  "skipped_dirs": [],
+  "n_cases": 90,
+  "faults": [
+    "cpu",
+    "delay",
+    "disk",
+    "loss",
+    "mem",
+    "socket"
+  ],
+  "services": [
+    "ts-auth-service",
+    "ts-order-service",
+    "ts-route-service",
+    "ts-train-service",
+    "ts-travel-service"
+  ],
+  "step_median_s_values": [
+    1.0
+  ],
+  "step_max_s_max": 1.0,
+  "pre_injection_s": {
+    "min": 720.0,
+    "median": 720.0,
+    "max": 720.0
+  },
+  "cases_pre_ge_600s": 90,
+  "post_injection_s": {
+    "min": 720.0,
+    "max": 720.0
+  },
+  "user_cols_missing_any_case": [
+    "ts-ui-dashboard_error"
+  ],
+  "pre_missing_frac_max": {
+    "ts-ui-dashboard_latency-50": 0,
+    "ts-ui-dashboard_latency-90": 0,
+    "ts-ui-dashboard_error": 0,
+    "ts-ui-dashboard_workload": 0
+  },
+  "cases_with_empty_time_rows": 0,
+  "n_overlaps": 0,
+  "overlaps": [],
+  "precondition_1_separate_runs": true,
+  "precondition_2_pre_ge_600s_all": true,
+  "cases": [
+    {
+      "case": "ts-auth-service_cpu/1",
+      "root_cause_service": "ts-auth-service",
+      "fault": "cpu",
+      "inject_time": 1705918105,
+      "start": 1705917385.0,
+      "end": 1705918825.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_delay/1",
+      "root_cause_service": "ts-auth-service",
+      "fault": "delay",
+      "inject_time": 1705921865,
+      "start": 1705921145.0,
+      "end": 1705922585.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_cpu/1",
+      "root_cause_service": "ts-order-service",
+      "fault": "cpu",
+      "inject_time": 1705935125,
+      "start": 1705934405.0,
+      "end": 1705935845.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [
+        "ts-ui-dashboard_error"
+      ],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_cpu/1",
+      "root_cause_service": "ts-route-service",
+      "fault": "cpu",
+      "inject_time": 1705938117,
+      "start": 1705937397.0,
+      "end": 1705938837.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_delay/1",
+      "root_cause_service": "ts-route-service",
+      "fault": "delay",
+      "inject_time": 1705939611,
+      "start": 1705938891.0,
+      "end": 1705940331.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_cpu/1",
+      "root_cause_service": "ts-train-service",
+      "fault": "cpu",
+      "inject_time": 1705942599,
+      "start": 1705941879.0,
+      "end": 1705943319.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_delay/1",
+      "root_cause_service": "ts-train-service",
+      "fault": "delay",
+      "inject_time": 1705944092,
+      "start": 1705943372.0,
+      "end": 1705944812.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_delay/1",
+      "root_cause_service": "ts-order-service",
+      "fault": "delay",
+      "inject_time": 1705952245,
+      "start": 1705951525.0,
+      "end": 1705952965.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_disk/1",
+      "root_cause_service": "ts-auth-service",
+      "fault": "disk",
+      "inject_time": 1705980016,
+      "start": 1705979296.0,
+      "end": 1705980736.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_socket/1",
+      "root_cause_service": "ts-auth-service",
+      "fault": "socket",
+      "inject_time": 1705981508,
+      "start": 1705980788.0,
+      "end": 1705982228.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_loss/1",
+      "root_cause_service": "ts-auth-service",
+      "fault": "loss",
+      "inject_time": 1705983003,
+      "start": 1705982283.0,
+      "end": 1705983723.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_disk/1",
+      "root_cause_service": "ts-order-service",
+      "fault": "disk",
+      "inject_time": 1705985281,
+      "start": 1705984561.0,
+      "end": 1705986001.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_socket/1",
+      "root_cause_service": "ts-order-service",
+      "fault": "socket",
+      "inject_time": 1705986772,
+      "start": 1705986052.0,
+      "end": 1705987492.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_loss/1",
+      "root_cause_service": "ts-order-service",
+      "fault": "loss",
+      "inject_time": 1705988266,
+      "start": 1705987546.0,
+      "end": 1705988986.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_disk/1",
+      "root_cause_service": "ts-route-service",
+      "fault": "disk",
+      "inject_time": 1705990546,
+      "start": 1705989826.0,
+      "end": 1705991266.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_socket/1",
+      "root_cause_service": "ts-route-service",
+      "fault": "socket",
+      "inject_time": 1705992046,
+      "start": 1705991326.0,
+      "end": 1705992766.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_loss/1",
+      "root_cause_service": "ts-route-service",
+      "fault": "loss",
+      "inject_time": 1705993539,
+      "start": 1705992819.0,
+      "end": 1705994259.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_socket/1",
+      "root_cause_service": "ts-train-service",
+      "fault": "socket",
+      "inject_time": 1705997317,
+      "start": 1705996597.0,
+      "end": 1705998037.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_mem/1",
+      "root_cause_service": "ts-train-service",
+      "fault": "mem",
+      "inject_time": 1706008312,
+      "start": 1706007592.0,
+      "end": 1706009032.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [
+        "ts-ui-dashboard_error"
+      ],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_disk/1",
+      "root_cause_service": "ts-train-service",
+      "fault": "disk",
+      "inject_time": 1706009807,
+      "start": 1706009087.0,
+      "end": 1706010527.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [
+        "ts-ui-dashboard_error"
+      ],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_disk/1",
+      "root_cause_service": "ts-travel-service",
+      "fault": "disk",
+      "inject_time": 1706012083,
+      "start": 1706011363.0,
+      "end": 1706012803.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_delay/1",
+      "root_cause_service": "ts-travel-service",
+      "fault": "delay",
+      "inject_time": 1706013574,
+      "start": 1706012854.0,
+      "end": 1706014294.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_cpu/2",
+      "root_cause_service": "ts-auth-service",
+      "fault": "cpu",
+      "inject_time": 1706023611,
+      "start": 1706022891.0,
+      "end": 1706024331.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_cpu/3",
+      "root_cause_service": "ts-auth-service",
+      "fault": "cpu",
+      "inject_time": 1706025155,
+      "start": 1706024435.0,
+      "end": 1706025875.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_mem/1",
+      "root_cause_service": "ts-auth-service",
+      "fault": "mem",
+      "inject_time": 1706026700,
+      "start": 1706025980.0,
+      "end": 1706027420.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_mem/2",
+      "root_cause_service": "ts-auth-service",
+      "fault": "mem",
+      "inject_time": 1706028246,
+      "start": 1706027526.0,
+      "end": 1706028966.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_disk/2",
+      "root_cause_service": "ts-auth-service",
+      "fault": "disk",
+      "inject_time": 1706031906,
+      "start": 1706031186.0,
+      "end": 1706032626.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_disk/3",
+      "root_cause_service": "ts-auth-service",
+      "fault": "disk",
+      "inject_time": 1706033453,
+      "start": 1706032733.0,
+      "end": 1706034173.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_socket/3",
+      "root_cause_service": "ts-auth-service",
+      "fault": "socket",
+      "inject_time": 1706036545,
+      "start": 1706035825.0,
+      "end": 1706037265.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_delay/2",
+      "root_cause_service": "ts-auth-service",
+      "fault": "delay",
+      "inject_time": 1706043049,
+      "start": 1706042329.0,
+      "end": 1706043769.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_loss/2",
+      "root_cause_service": "ts-auth-service",
+      "fault": "loss",
+      "inject_time": 1706044594,
+      "start": 1706043874.0,
+      "end": 1706045314.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_loss/3",
+      "root_cause_service": "ts-auth-service",
+      "fault": "loss",
+      "inject_time": 1706046142,
+      "start": 1706045422.0,
+      "end": 1706046862.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_cpu/2",
+      "root_cause_service": "ts-order-service",
+      "fault": "cpu",
+      "inject_time": 1706051909,
+      "start": 1706051189.0,
+      "end": 1706052629.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_cpu/3",
+      "root_cause_service": "ts-order-service",
+      "fault": "cpu",
+      "inject_time": 1706053461,
+      "start": 1706052741.0,
+      "end": 1706054181.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_disk/2",
+      "root_cause_service": "ts-order-service",
+      "fault": "disk",
+      "inject_time": 1706059803,
+      "start": 1706059083.0,
+      "end": 1706060523.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_disk/3",
+      "root_cause_service": "ts-order-service",
+      "fault": "disk",
+      "inject_time": 1706061352,
+      "start": 1706060632.0,
+      "end": 1706062072.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_socket/2",
+      "root_cause_service": "ts-order-service",
+      "fault": "socket",
+      "inject_time": 1706062900,
+      "start": 1706062180.0,
+      "end": 1706063620.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_delay/2",
+      "root_cause_service": "ts-order-service",
+      "fault": "delay",
+      "inject_time": 1706067125,
+      "start": 1706066405.0,
+      "end": 1706067845.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_delay/3",
+      "root_cause_service": "ts-order-service",
+      "fault": "delay",
+      "inject_time": 1706068673,
+      "start": 1706067953.0,
+      "end": 1706069393.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_loss/2",
+      "root_cause_service": "ts-order-service",
+      "fault": "loss",
+      "inject_time": 1706070221,
+      "start": 1706069501.0,
+      "end": 1706070941.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_loss/3",
+      "root_cause_service": "ts-order-service",
+      "fault": "loss",
+      "inject_time": 1706071770,
+      "start": 1706071050.0,
+      "end": 1706072490.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_cpu/2",
+      "root_cause_service": "ts-route-service",
+      "fault": "cpu",
+      "inject_time": 1706076163,
+      "start": 1706075443.0,
+      "end": 1706076883.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_cpu/3",
+      "root_cause_service": "ts-route-service",
+      "fault": "cpu",
+      "inject_time": 1706077706,
+      "start": 1706076986.0,
+      "end": 1706078426.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_mem/2",
+      "root_cause_service": "ts-route-service",
+      "fault": "mem",
+      "inject_time": 1706082132,
+      "start": 1706081412.0,
+      "end": 1706082852.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_mem/3",
+      "root_cause_service": "ts-route-service",
+      "fault": "mem",
+      "inject_time": 1706083682,
+      "start": 1706082962.0,
+      "end": 1706084402.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_disk/2",
+      "root_cause_service": "ts-route-service",
+      "fault": "disk",
+      "inject_time": 1706085230,
+      "start": 1706084510.0,
+      "end": 1706085950.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_socket/2",
+      "root_cause_service": "ts-route-service",
+      "fault": "socket",
+      "inject_time": 1706088233,
+      "start": 1706087513.0,
+      "end": 1706088953.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_socket/3",
+      "root_cause_service": "ts-route-service",
+      "fault": "socket",
+      "inject_time": 1706089779,
+      "start": 1706089059.0,
+      "end": 1706090499.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_delay/2",
+      "root_cause_service": "ts-route-service",
+      "fault": "delay",
+      "inject_time": 1706091325,
+      "start": 1706090605.0,
+      "end": 1706092045.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_delay/3",
+      "root_cause_service": "ts-route-service",
+      "fault": "delay",
+      "inject_time": 1706092874,
+      "start": 1706092154.0,
+      "end": 1706093594.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_loss/2",
+      "root_cause_service": "ts-route-service",
+      "fault": "loss",
+      "inject_time": 1706094419,
+      "start": 1706093699.0,
+      "end": 1706095139.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_loss/3",
+      "root_cause_service": "ts-route-service",
+      "fault": "loss",
+      "inject_time": 1706102401,
+      "start": 1706101681.0,
+      "end": 1706103121.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_cpu/2",
+      "root_cause_service": "ts-train-service",
+      "fault": "cpu",
+      "inject_time": 1706105498,
+      "start": 1706104778.0,
+      "end": 1706106218.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_cpu/3",
+      "root_cause_service": "ts-train-service",
+      "fault": "cpu",
+      "inject_time": 1706107045,
+      "start": 1706106325.0,
+      "end": 1706107765.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_mem/2",
+      "root_cause_service": "ts-train-service",
+      "fault": "mem",
+      "inject_time": 1706111117,
+      "start": 1706110397.0,
+      "end": 1706111837.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_mem/3",
+      "root_cause_service": "ts-train-service",
+      "fault": "mem",
+      "inject_time": 1706112664,
+      "start": 1706111944.0,
+      "end": 1706113384.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_disk/2",
+      "root_cause_service": "ts-train-service",
+      "fault": "disk",
+      "inject_time": 1706114212,
+      "start": 1706113492.0,
+      "end": 1706114932.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_disk/3",
+      "root_cause_service": "ts-train-service",
+      "fault": "disk",
+      "inject_time": 1706115759,
+      "start": 1706115039.0,
+      "end": 1706116479.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_socket/2",
+      "root_cause_service": "ts-train-service",
+      "fault": "socket",
+      "inject_time": 1706117304,
+      "start": 1706116584.0,
+      "end": 1706118024.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_socket/3",
+      "root_cause_service": "ts-train-service",
+      "fault": "socket",
+      "inject_time": 1706121899,
+      "start": 1706121179.0,
+      "end": 1706122619.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_delay/2",
+      "root_cause_service": "ts-train-service",
+      "fault": "delay",
+      "inject_time": 1706123446,
+      "start": 1706122726.0,
+      "end": 1706124166.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_delay/3",
+      "root_cause_service": "ts-train-service",
+      "fault": "delay",
+      "inject_time": 1706124991,
+      "start": 1706124271.0,
+      "end": 1706125711.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_loss/2",
+      "root_cause_service": "ts-train-service",
+      "fault": "loss",
+      "inject_time": 1706126537,
+      "start": 1706125817.0,
+      "end": 1706127257.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_loss/3",
+      "root_cause_service": "ts-train-service",
+      "fault": "loss",
+      "inject_time": 1706128083,
+      "start": 1706127363.0,
+      "end": 1706128803.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_cpu/2",
+      "root_cause_service": "ts-travel-service",
+      "fault": "cpu",
+      "inject_time": 1706135598,
+      "start": 1706134878.0,
+      "end": 1706136318.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_cpu/3",
+      "root_cause_service": "ts-travel-service",
+      "fault": "cpu",
+      "inject_time": 1706137144,
+      "start": 1706136424.0,
+      "end": 1706137864.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_disk/2",
+      "root_cause_service": "ts-travel-service",
+      "fault": "disk",
+      "inject_time": 1706143230,
+      "start": 1706142510.0,
+      "end": 1706143950.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_disk/3",
+      "root_cause_service": "ts-travel-service",
+      "fault": "disk",
+      "inject_time": 1706144777,
+      "start": 1706144057.0,
+      "end": 1706145497.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_socket/1",
+      "root_cause_service": "ts-travel-service",
+      "fault": "socket",
+      "inject_time": 1706146324,
+      "start": 1706145604.0,
+      "end": 1706147044.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_socket/2",
+      "root_cause_service": "ts-travel-service",
+      "fault": "socket",
+      "inject_time": 1706148724,
+      "start": 1706148004.0,
+      "end": 1706149444.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_socket/3",
+      "root_cause_service": "ts-travel-service",
+      "fault": "socket",
+      "inject_time": 1706150271,
+      "start": 1706149551.0,
+      "end": 1706150991.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_delay/2",
+      "root_cause_service": "ts-travel-service",
+      "fault": "delay",
+      "inject_time": 1706151818,
+      "start": 1706151098.0,
+      "end": 1706152538.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_delay/3",
+      "root_cause_service": "ts-travel-service",
+      "fault": "delay",
+      "inject_time": 1706153370,
+      "start": 1706152650.0,
+      "end": 1706154090.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_loss/2",
+      "root_cause_service": "ts-travel-service",
+      "fault": "loss",
+      "inject_time": 1706154918,
+      "start": 1706154198.0,
+      "end": 1706155638.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_mem/1",
+      "root_cause_service": "ts-route-service",
+      "fault": "mem",
+      "inject_time": 1706179570,
+      "start": 1706178850.0,
+      "end": 1706180290.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-route-service_disk/3",
+      "root_cause_service": "ts-route-service",
+      "fault": "disk",
+      "inject_time": 1706183080,
+      "start": 1706182360.0,
+      "end": 1706183800.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_mem/1",
+      "root_cause_service": "ts-order-service",
+      "fault": "mem",
+      "inject_time": 1706198902,
+      "start": 1706198182.0,
+      "end": 1706199622.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_mem/3",
+      "root_cause_service": "ts-order-service",
+      "fault": "mem",
+      "inject_time": 1706200452,
+      "start": 1706199732.0,
+      "end": 1706201172.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_mem/1",
+      "root_cause_service": "ts-travel-service",
+      "fault": "mem",
+      "inject_time": 1706202000,
+      "start": 1706201280.0,
+      "end": 1706202720.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_mem/2",
+      "root_cause_service": "ts-travel-service",
+      "fault": "mem",
+      "inject_time": 1706203551,
+      "start": 1706202831.0,
+      "end": 1706204271.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_mem/3",
+      "root_cause_service": "ts-travel-service",
+      "fault": "mem",
+      "inject_time": 1706207458,
+      "start": 1706206738.0,
+      "end": 1706208178.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_mem/2",
+      "root_cause_service": "ts-order-service",
+      "fault": "mem",
+      "inject_time": 1708443983,
+      "start": 1708443263.0,
+      "end": 1708444703.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-train-service_loss/1",
+      "root_cause_service": "ts-train-service",
+      "fault": "loss",
+      "inject_time": 1708448623,
+      "start": 1708447903.0,
+      "end": 1708449343.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_cpu/1",
+      "root_cause_service": "ts-travel-service",
+      "fault": "cpu",
+      "inject_time": 1708453056,
+      "start": 1708452336.0,
+      "end": 1708453776.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_loss/1",
+      "root_cause_service": "ts-travel-service",
+      "fault": "loss",
+      "inject_time": 1708454598,
+      "start": 1708453878.0,
+      "end": 1708455318.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-travel-service_loss/3",
+      "root_cause_service": "ts-travel-service",
+      "fault": "loss",
+      "inject_time": 1708456140,
+      "start": 1708455420.0,
+      "end": 1708456860.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_mem/3",
+      "root_cause_service": "ts-auth-service",
+      "fault": "mem",
+      "inject_time": 1708747254,
+      "start": 1708746534.0,
+      "end": 1708747974.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_socket/2",
+      "root_cause_service": "ts-auth-service",
+      "fault": "socket",
+      "inject_time": 1708748796,
+      "start": 1708748076.0,
+      "end": 1708749516.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-order-service_socket/3",
+      "root_cause_service": "ts-order-service",
+      "fault": "socket",
+      "inject_time": 1708751883,
+      "start": 1708751163.0,
+      "end": 1708752603.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    },
+    {
+      "case": "ts-auth-service_delay/3",
+      "root_cause_service": "ts-auth-service",
+      "fault": "delay",
+      "inject_time": 1708817505,
+      "start": 1708816785.0,
+      "end": 1708818225.0,
+      "rows": 1441,
+      "rows_empty_time": 0,
+      "step_median_s": 1.0,
+      "step_max_s": 1.0,
+      "pre_injection_s": 720.0,
+      "post_injection_s": 720.0,
+      "pre_rows": 720,
+      "user_cols_present": [
+        "ts-ui-dashboard_error",
+        "ts-ui-dashboard_latency-50",
+        "ts-ui-dashboard_latency-90",
+        "ts-ui-dashboard_workload"
+      ],
+      "user_cols_missing": [],
+      "pre_missing_frac": {
+        "ts-ui-dashboard_latency-50": 0.0,
+        "ts-ui-dashboard_latency-90": 0.0,
+        "ts-ui-dashboard_error": 0.0,
+        "ts-ui-dashboard_workload": 0.0
+      }
+    }
+  ]
+}

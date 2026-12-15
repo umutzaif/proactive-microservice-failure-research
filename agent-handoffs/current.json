@@ -1,16 +1,17 @@
 {
   "schema_version": 1,
-  "task_id": "D154-D153-MANIFEST-EOL-PORTABILITY",
-  "title": "D153 manifest EOL portability fix",
-  "state": "complete",
-  "generated_utc": "2026-11-28T11:41:53.309135Z",
+  "task_id": "D154-G0A-RE2-STRUCTURAL",
+  "title": "D-154 G0a structural check on RCAEval RE2 (SS, OB, TT)",
+  "state": "verification",
+  "generated_utc": "2026-12-15T08:42:19.191168Z",
   "repository": {
-    "head": "488cf6366b2297c6d999521e1e206230172b84d7",
-    "branch": "codex/d153-turkish-manifest-portability-fix",
+    "head": "c2b1ef434f3df4c4192376afc60913e6e3152d24",
+    "branch": "codex/d154-offline-scope-siu2027",
     "status_porcelain": [
       " M agent-handoffs/current.json",
-      " M p0-env/scripts/test-d148-publication-eol-portability.py",
-      " M p0-env/scripts/verify-d148-week13-turkish-guide.py"
+      " M research_decisions.md",
+      "?? p0-env/artifacts/D154-SIU2027-PAPER/",
+      "?? p0-env/scripts/d154-g0a-re2-inventory.py"
     ]
   },
   "canonical_sources": [
@@ -20,7 +21,7 @@
     },
     {
       "path": "research_decisions.md",
-      "sha256": "80691714f5cfb74e89408ee7ca1cac7f3289b26c140d540ecc2f0aa9b32bad9f"
+      "sha256": "769d3ecbfcf0ab408ed8fb1e04241630051d1049db71c4eca57fc3b2229c197d"
     },
     {
       "path": "experiment_protocol.md",
@@ -56,16 +57,19 @@
     ]
   },
   "scope": [
-    "Normalize Week13 manifest self-hash through the declared CRLF-to-LF portable byte rule and cover it in the publication EOL regression test; no artifact, evidence, claim, runtime or submission change."
+    "Offline RCAEval RE2 download (md5-verified) and structural inventory only; data kept outside the repo under C:/Users/Asus-PC/Documents/pmfr-open-data and D:/pmfr-open-data. No post-injection metric values read; no SLO, labelling, model, LLM, runtime, external communication, upload or submission."
   ],
   "completed": [
-    "Native Windows Week13 verifier and D148 EOL portability regression both pass; only verifier, regression test and operational handoff changed."
+    "RE2-SS, RE2-OB, RE2-TT downloaded from Zenodo 14590730; md5 matched.",
+    "G0a inventory: 270 cases, 1 s sampling, 720 s pre-injection everywhere (precondition 2 met); precondition 1 met in OB and TT, one SS overlap orders_disk/1->2 (311 s).",
+    "User decision 2026-12-15: keep option B and exclude RE2-SS/orders_disk/2 from the normal-role pool as a recorded protocol deviation."
   ],
   "next_actions": [
-    "Commit, push, open and merge focused hotfix PR; then verify an LF checkout."
+    "Commit inventory script, G0a outputs and D-154 update only after explicit user approval.",
+    "P3: define latency-based SLO files per entry service and freeze them before any post-injection value is read; then G0b."
   ],
   "open_questions": [
-    "None for D154; scientific and submission gates remain unchanged."
+    "CikolataliPuding and selameddin ratification of D-154 before G1 (2027-01-04)."
   ],
   "verification": {
     "command": ".\\tools\\invoke-agent-handoff.ps1 verify",
